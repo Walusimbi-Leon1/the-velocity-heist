@@ -1,10 +1,6 @@
 name: Audiobook Generation
 
 on:
-  schedule:
-    # Every 3 days, staggered hour per book to spread CI load.
-    # This default is 07:00 UTC; each book repo overrides its own hour.
-    - cron: '0 10 */3 * *'
   workflow_dispatch:
 
 # ── Self-contained audiobook pipeline (no VPS) ───────────────────────────────
